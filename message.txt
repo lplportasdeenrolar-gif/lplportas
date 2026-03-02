@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LPL Portas - Automáticas e Manuais</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family:'Montserrat', sans-serif; background:#f5f7fa; color:#1f2937; line-height:1.6; scroll-behavior: smooth;}
+    a {text-decoration:none;}
+    header {background:linear-gradient(135deg,#0f172a,#1e293b); color:white; padding:100px 20px; text-align:center;}
+    header h1 {font-size:3rem; margin-bottom:10px; opacity:0; transform:translateY(20px); animation:fadeInUp 1s forwards;}
+    header p {font-size:1.2rem; margin-bottom:20px; opacity:0; transform:translateY(20px); animation:fadeInUp 1s 0.3s forwards;}
+    .btn {background:#fbbf24; color:#1f2937; padding:15px 30px; border-radius:8px; font-weight:bold; transition:0.3s; display:inline-block;}
+    .btn:hover {background:#f59e0b;}
+    nav {display:flex; justify-content:center; gap:30px; padding:15px; background:#0f172a; position:sticky; top:0; z-index:100;}
+    nav a {color:white; font-weight:bold; transition:0.3s;}
+    nav a:hover {color:#fbbf24;}
+    section {padding:80px 20px; max-width:1200px; margin:0 auto; text-align:center;}
+    section h2 {font-size:2.2rem; margin-bottom:20px; color:#111827; opacity:0; transform:translateY(20px); transition:0.5s;}
+    .products, .gallery {display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin-top:40px;}
+    .card {background:white; border-radius:15px; box-shadow:0 10px 20px rgba(0,0,0,0.1); overflow:hidden; width:300px; transition:transform 0.3s, opacity 0.5s; opacity:0; transform:translateY(20px);}
+    .card:hover {transform:translateY(-10px);}
+    .card img {width:100%; height:200px; object-fit:cover;}
+    .card h3 {margin:15px 0 10px 0; color:#0f172a;}
+    .card p {padding:0 15px 20px 15px; font-size:0.95rem; color:#374151;}
+    /* Galeria */
+    .gallery {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin-top:40px;}
+    .gallery img {width:100%; border-radius:12px; box-shadow:0 8px 16px rgba(0,0,0,0.1); cursor:pointer; transition:transform 0.3s, box-shadow 0.3s; opacity:0; transform:scale(0.9);}
+    .gallery img:hover {transform:scale(1.05); box-shadow:0 12px 24px rgba(0,0,0,0.2);}
+    /* Lightbox */
+    .lightbox {position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); display:none; justify-content:center; align-items:center; z-index:200;}
+    .lightbox img {max-width:90%; max-height:90%; border-radius:10px;}
+    .contact p {margin:10px 0; font-size:1rem; opacity:0; transform:translateY(20px); transition:0.5s;}
+    form {background:white; padding:30px; border-radius:15px; box-shadow:0 10px 20px rgba(0,0,0,0.1); max-width:600px; margin:40px auto; opacity:0; transform:translateY(20px); transition:0.5s;}
+    form input, form textarea {width:100%; padding:15px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:1rem;}
+    form button {background:#fbbf24; color:#1f2937; padding:15px 30px; border:none; border-radius:8px; font-weight:bold; cursor:pointer; transition:0.3s;}
+    form button:hover {background:#f59e0b;}
+    footer {background:#0f172a; color:white; padding:30px 20px; text-align:center; font-size:0.9rem;}
+    @media(max-width:768px){.products,.gallery{flex-direction:column; align-items:center;}}
+    @keyframes fadeInUp {to {opacity:1; transform:translateY(0);}}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>LPL Portas</h1>
+    <p>Especialistas em Portas Automáticas e Manuais para Residências, Comércio e Indústria</p>
+    <a href="#contato" class="btn">Solicitar Orçamento</a>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre a LPL Portas</h2>
+    <p>
+        A LPL Portas oferece soluções completas em portas automáticas e manuais,
+        combinando tecnologia, segurança e design moderno. Instalamos e mantemos portas
+        de alta qualidade para residências, comércios e indústrias.
+    </p>
+</section>
+
+<section id="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598300053653-2f6b2f389689" alt="Porta Automática">
+            <h3>Portas Automáticas</h3>
+            <p>Modelos deslizantes, basculantes e industriais com tecnologia avançada e máxima segurança.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1582582429029-c7f7c47e8a52" alt="Porta Manual">
+            <h3>Portas Manuais</h3>
+            <p>Portas resistentes e elegantes, ideais para residências e comércios.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4" alt="Manutenção">
+            <h3>Manutenção e Assistência</h3>
+            <p>Serviço técnico especializado para garantir segurança e funcionamento perfeito de suas portas.</p>
+        </div>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>Galeria de Portas Reais</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1616627989864-64e1d129981b" alt="Porta Real 1">
+        <img src="https://images.unsplash.com/photo-1616627989865-6c2d2349aaf4" alt="Porta Real 2">
+        <img src="https://images.unsplash.com/photo-1616627989866-5f2a2291c1b5" alt="Porta Real 3">
+        <img src="https://images.unsplash.com/photo-1616627989867-7b5f2291b6c7" alt="Porta Real 4">
+        <img src="https://images.unsplash.com/photo-1616627989868-6e1b2391c8d8" alt="Porta Real 5">
+        <img src="https://images.unsplash.com/photo-1616627989869-7c2a2491d0e2" alt="Porta Real 6">
+    </div>
+</section>
+
+<section id="contato" class="contact">
+    <h2>Contato</h2>
+    <p>📞 (43) 98481-5819</p>
+    <p>📧 contato@lplportas.com</p>
+    <p>📍 Cambé - Paraná</p>
+    <a href="https://wa.me/5543984815819" target="_blank" class="btn">WhatsApp</a>
+
+    <form id="orcamento-form">
+        <h3>Solicite seu Orçamento</h3>
+        <input type="text" name="nome" placeholder="Nome completo" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <input type="tel" name="telefone" placeholder="Telefone" required>
+        <textarea name="mensagem" rows="5" placeholder="Detalhes do projeto" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<div class="lightbox" id="lightbox">
+    <img src="" alt="Ampliar imagem">
+</div>
+
+<footer>
+    <p>© 2026 LPL Portas - Todos os direitos reservados</p>
+</footer>
+
+<script>
+    // Animações ao rolar
+    const sections = document.querySelectorAll('section, .card, .gallery img, .contact p, form');
+    const observer = new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{
+            if(entry.isIntersecting){entry.target.style.opacity = 1; entry.target.style.transform = 'translateY(0)';}
+        });
+    }, {threshold:0.1});
+    sections.forEach(el=>observer.observe(el));
+
+    // Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = lightbox.querySelector('img');
+    document.querySelectorAll('.gallery img').forEach(img=>{
+        img.addEventListener('click', ()=>{
+            lightbox.style.display = 'flex';
+            lightboxImg.src = img.src;
+        });
+    });
+    lightbox.addEventListener('click', ()=>{lightbox.style.display='none';});
+
+    // Formulário (simulado)
+    const form = document.getElementById('orcamento-form');
+    form.addEventListener('submit', e=>{
+        e.preventDefault();
+        alert('Obrigado! Seu orçamento foi enviado com sucesso.');
+        form.reset();
+    });
+</script>
+
+</body>
+</html>
